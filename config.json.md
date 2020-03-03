@@ -1,3 +1,4 @@
+```json
 {
     "dbms": "mysql",
     "user": "root",
@@ -5,3 +6,4 @@
     "protocol": "tcp(db:3306)",
     "db_name": "todotweet_db"
 }
+```
